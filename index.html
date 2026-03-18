@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evergreen Market | Premium Grocery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- NAV -->
+  <header id="header">
+    <nav class="nav container">
+      <a href="#" class="logo">
+        <div class="logo-mark">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <circle cx="14" cy="14" r="13" stroke="#E8F5C8" stroke-width="1.5"/>
+            <path d="M14 6 C10 10, 6 12, 7 18 C9 22, 14 23, 14 23 C14 23, 19 22, 21 18 C22 12, 18 10, 14 6Z" fill="#E8F5C8" opacity="0.9"/>
+            <circle cx="14" cy="10" r="2" fill="#1A3A2A"/>
+          </svg>
+        </div>
+        <span>Evergreen<em>Market</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#categories">Shop</a></li>
+        <li><a href="#best-sellers">Favourites</a></li>
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#fresh">Fresh</a></li>
+        <li><a href="#hours">Hours</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 001.99 1.61h9.72a2 2 0 001.99-1.61L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="cta-pill" onclick="document.getElementById('hours').scrollIntoView({behavior:'smooth'})">Start Shopping</button>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#categories">Shop</a>
+      <a href="#best-sellers">Favourites</a>
+      <a href="#deals">Deals</a>
+      <a href="#fresh">Fresh</a>
+      <a href="#hours">Hours</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">Premium Groceries · Est. 2009</span>
+        <h1>The market,<br><em>reimagined</em><br>for you.</h1>
+        <p class="hero-sub">Hand-picked produce, artisan goods, and everyday staples — delivered before your morning coffee.</p>
+        <div class="hero-btns">
+          <button class="btn-primary" onclick="document.getElementById('best-sellers').scrollIntoView({behavior:'smooth'})">Shop now</button>
+          <button class="btn-ghost" onclick="document.getElementById('deals').scrollIntoView({behavior:'smooth'})">Today's deals →</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span>4.9★</span><small>Rating</small></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span>12k+</span><small>Members</small></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span>1hr</span><small>Delivery</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-big">
+          <div class="hero-card-emoji">🥬</div>
+          <div class="hero-card-text">
+            <strong>Organic Harvest</strong>
+            <span>Just arrived this morning</span>
+          </div>
+          <span class="badge-fresh">Fresh</span>
+        </div>
+        <div class="hero-float float-1">
+          <span>🍋</span>
+          <div>
+            <strong>Citrus Box</strong>
+            <span>Save 30%</span>
+          </div>
+        </div>
+        <div class="hero-float float-2">
+          <span>🫐</span>
+          <div>
+            <strong>Wild Blueberries</strong>
+            <span>★★★★★</span>
+          </div>
+        </div>
+        <div class="hero-float float-3">
+          <span>🥐</span>
+          <div>
+            <strong>Bakery Fresh</strong>
+            <span>Daily bake</span>
+          </div>
+        </div>
+        <div class="hero-orb"></div>
+      </div>
+    </div>
+    <div class="hero-marquee">
+      <div class="marquee-track">
+        <span>Organic Produce</span><span>·</span>
+        <span>Wild-Caught Seafood</span><span>·</span>
+        <span>Artisan Bakery</span><span>·</span>
+        <span>Free Delivery Over $45</span><span>·</span>
+        <span>Seasonal Boxes</span><span>·</span>
+        <span>Same-Day Pickup</span><span>·</span>
+        <span>Organic Produce</span><span>·</span>
+        <span>Wild-Caught Seafood</span><span>·</span>
+        <span>Artisan Bakery</span><span>·</span>
+        <span>Free Delivery Over $45</span><span>·</span>
+        <span>Seasonal Boxes</span><span>·</span>
+        <span>Same-Day Pickup</span><span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Everything you need</span>
+          <h2>Browse by <em>category</em></h2>
+        </div>
+        <a href="#" class="link-arrow">View all →</a>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card cat-produce reveal">
+          <div class="cat-icon">🥦</div>
+          <h3>Produce</h3>
+          <p>Farm-to-table, certified organic.</p>
+          <span class="cat-count">180+ items</span>
+        </div>
+        <div class="cat-card cat-dairy reveal" style="--d:.1s">
+          <div class="cat-icon">🧀</div>
+          <h3>Dairy & Eggs</h3>
+          <p>Local farms, grass-fed, free-range.</p>
+          <span class="cat-count">60+ items</span>
+        </div>
+        <div class="cat-card cat-meat reveal" style="--d:.2s">
+          <div class="cat-icon">🥩</div>
+          <h3>Meat</h3>
+          <p>Humanely raised, pasture-fed.</p>
+          <span class="cat-count">45+ items</span>
+        </div>
+        <div class="cat-card cat-seafood reveal" style="--d:.3s">
+          <div class="cat-icon">🐟</div>
+          <h3>Seafood</h3>
+          <p>Wild-caught and responsibly sourced.</p>
+          <span class="cat-count">30+ items</span>
+        </div>
+        <div class="cat-card cat-bakery reveal" style="--d:.4s">
+          <div class="cat-icon">🍞</div>
+          <h3>Bakery</h3>
+          <p>Fresh loaves baked every morning.</p>
+          <span class="cat-count">25+ items</span>
+        </div>
+        <div class="cat-card cat-pantry reveal" style="--d:.5s">
+          <div class="cat-icon">🫙</div>
+          <h3>Pantry</h3>
+          <p>Staples, sauces, and specialty goods.</p>
+          <span class="cat-count">200+ items</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEST SELLERS -->
+  <section id="best-sellers" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow light">Member favorites</span>
+          <h2>Best <em>Sellers</em></h2>
+        </div>
+        <a href="#" class="link-arrow light">View all →</a>
+      </div>
+      <div class="products-grid">
+        <div class="product-card reveal" data-name="Emerald Spinach" data-price="3.20">
+          <div class="product-img">🌿</div>
+          <div class="product-info">
+            <div class="product-tag">Organic</div>
+            <h3>Emerald Spinach</h3>
+            <p>6 oz · organic bunch</p>
+            <div class="product-footer">
+              <span class="price">$3.20</span>
+              <div class="stars">★★★★★</div>
+              <button class="add-btn" data-add aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.1s" data-name="Golden Honeycrisp" data-price="4.80">
+          <div class="product-img">🍎</div>
+          <div class="product-info">
+            <div class="product-tag">Local</div>
+            <h3>Golden Honeycrisp</h3>
+            <p>1 lb · orchard fresh</p>
+            <div class="product-footer">
+              <span class="price">$4.80</span>
+              <div class="stars">★★★★☆</div>
+              <button class="add-btn" data-add aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.2s" data-name="Coastal Salmon" data-price="14.00">
+          <div class="product-img">🐟</div>
+          <div class="product-info">
+            <div class="product-tag">Wild</div>
+            <h3>Coastal Salmon</h3>
+            <p>8 oz · wild caught</p>
+            <div class="product-footer">
+              <span class="price">$14.00</span>
+              <div class="stars">★★★★★</div>
+              <button class="add-btn" data-add aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.3s" data-name="Stoneground Oats" data-price="6.50">
+          <div class="product-img">🌾</div>
+          <div class="product-info">
+            <div class="product-tag">Pantry</div>
+            <h3>Stoneground Oats</h3>
+            <p>2 lb · pantry staple</p>
+            <div class="product-footer">
+              <span class="price">$6.50</span>
+              <div class="stars">★★★★☆</div>
+              <button class="add-btn" data-add aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEALS -->
+  <section id="deals" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Limited stock</span>
+          <h2>Today's <em>Deals</em></h2>
+        </div>
+        <div class="countdown-wrap">
+          <span class="eyebrow">Ends in</span>
+          <span class="countdown" id="countdown">--:--:--</span>
+        </div>
+      </div>
+      <div class="deals-grid">
+        <div class="deal-card reveal">
+          <div class="deal-badge">Save 30%</div>
+          <div class="deal-emoji">🍊</div>
+          <h3>Market Citrus Box</h3>
+          <p>Three varietals, hand-selected and packed before sunrise.</p>
+          <div class="deal-price"><span class="old">$28.00</span><span class="new">$19.60</span></div>
+          <button class="btn-primary">Claim Deal</button>
+        </div>
+        <div class="deal-card reveal" style="--d:.15s">
+          <div class="deal-badge">2 for 1</div>
+          <div class="deal-emoji">🥖</div>
+          <h3>Artisan Bread Duo</h3>
+          <p>Warm sourdough and rosemary focaccia, baked daily.</p>
+          <div class="deal-price"><span class="old">$16.00</span><span class="new">$8.00</span></div>
+          <button class="btn-primary">Claim Deal</button>
+        </div>
+        <div class="deal-card reveal" style="--d:.3s">
+          <div class="deal-badge">Save 25%</div>
+          <div class="deal-emoji">🦞</div>
+          <h3>Seafood Supper Kit</h3>
+          <p>Salmon, citrus butter, and herb salad kit for two.</p>
+          <div class="deal-price"><span class="old">$36.00</span><span class="new">$27.00</span></div>
+          <button class="btn-primary">Claim Deal</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRESH ARRIVALS -->
+  <section id="fresh" class="section section-accent">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Just stocked</span>
+          <h2>Fresh <em>Arrivals</em></h2>
+        </div>
+        <a href="#" class="link-arrow">View all →</a>
+      </div>
+      <div class="fresh-grid">
+        <div class="product-card fresh reveal" data-name="Midnight Cold Brew" data-price="5.40">
+          <div class="product-img">☕</div>
+          <div class="product-info">
+            <div class="product-tag new-tag">New</div>
+            <h3>Midnight Cold Brew</h3>
+            <p>12 oz · small batch</p>
+            <div class="product-footer">
+              <span class="price">$5.40</span>
+              <div class="stars">★★★★☆</div>
+              <button class="add-btn" data-add aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card fresh reveal" style="--d:.1s" data-name="Alpine Yogurt" data-price="4.10">
+          <div class="product-img">🫙</div>
+          <div class="product-info">
+            <div class="product-tag new-tag">New</div>
+            <h3>Alpine Yogurt</h3>
+            <p>16 oz · vanilla bean</p>
+            <div class="product-footer">
+              <span class="price">$4.10</span>
+              <div class="stars">★★★★★</div>
+              <button class="add-btn" data-add aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card fresh reveal" style="--d:.2s" data-name="Harvest Carrots" data-price="3.00">
+          <div class="product-img">🥕</div>
+          <div class="product-info">
+            <div class="product-tag new-tag">New</div>
+            <h3>Harvest Carrots</h3>
+            <p>1 lb · heirloom mix</p>
+            <div class="product-footer">
+              <span class="price">$3.00</span>
+              <div class="stars">★★★★☆</div>
+              <button class="add-btn" data-add aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Trusted by locals</span>
+        <h2>What our <em>members</em> say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The freshness is unmatched. My weekly box feels like a curated market run without leaving home."</blockquote>
+          <div class="testimonial-author">
+            <div class="avatar">A</div>
+            <div><strong>Avery K.</strong><span>Member since 2021</span></div>
+          </div>
+        </div>
+        <div class="testimonial reveal" style="--d:.15s">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Packaging is beautiful, delivery is fast, and the produce lasts longer than any other service."</blockquote>
+          <div class="testimonial-author">
+            <div class="avatar">J</div>
+            <div><strong>Jordan S.</strong><span>Member since 2022</span></div>
+          </div>
+        </div>
+        <div class="testimonial reveal" style="--d:.3s">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Finally a grocery service that actually cares about where food comes from. Truly exceptional quality."</blockquote>
+          <div class="testimonial-author">
+            <div class="avatar">M</div>
+            <div><strong>Maya R.</strong><span>Member since 2020</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS + CTA -->
+  <section id="hours" class="section section-dark">
+    <div class="container hours-container">
+      <div class="hours-card reveal">
+        <span class="eyebrow light">Open daily</span>
+        <h2>Store <em>Hours</em></h2>
+        <div class="hours-list">
+          <div class="hours-row"><span>Mon – Fri</span><span>7:00 AM – 9:00 PM</span></div>
+          <div class="hours-row"><span>Saturday</span><span>8:00 AM – 8:00 PM</span></div>
+          <div class="hours-row"><span>Sunday</span><span>8:00 AM – 7:00 PM</span></div>
+        </div>
+        <p class="hours-note">🚚 Pickup & delivery available every day</p>
+      </div>
+      <div class="cta-card reveal" style="--d:.2s">
+        <div class="cta-badge">Evergreen<strong>+</strong></div>
+        <h3>Delivery, designed around your schedule.</h3>
+        <p>Join Evergreen+ for free delivery on orders over $45 and early access to seasonal boxes.</p>
+        <ul class="cta-perks">
+          <li>✓ Free delivery on $45+</li>
+          <li>✓ Early seasonal box access</li>
+          <li>✓ Members-only deals</li>
+          <li>✓ Cancel anytime</li>
+        </ul>
+        <button class="btn-primary">Start Delivery</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark small">
+            <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="13" stroke="#E8F5C8" stroke-width="1.5"/>
+              <path d="M14 6 C10 10, 6 12, 7 18 C9 22, 14 23, 14 23 C14 23, 19 22, 21 18 C22 12, 18 10, 14 6Z" fill="#E8F5C8" opacity="0.9"/>
+            </svg>
+          </div>
+          <span>Evergreen<em>Market</em></span>
+        </div>
+        <p>Premium groceries for modern routines.<br>Fresh, fast, and always curated.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Explore</h4>
+          <a href="#categories">Categories</a>
+          <a href="#best-sellers">Best Sellers</a>
+          <a href="#deals">Today's Deals</a>
+          <a href="#fresh">Fresh Arrivals</a>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <a href="#hours">Store Hours</a>
+          <a href="#testimonials">Member Stories</a>
+          <a href="mailto:hello@evergreenmarket.com">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Evergreen Market. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- CART TOAST -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✓</span>
+    <span id="toastMsg">Added to cart</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
